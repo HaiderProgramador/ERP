@@ -1,0 +1,20 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+media/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Variables privadas
+.env
+
+# Editor
+.vscode/
+.idea/
